@@ -407,7 +407,7 @@ useEffect(() => {
       </h2>
 
       <p className="mt-6 text-lg leading-8 text-slate-300">
-        At Go2Market LLC, we are committed to providing a fast, convenient,
+        At Go2Market, we are committed to providing a fast, convenient,
         and enjoyable shopping experience for every customer. Whether you're
         fueling your vehicle, grabbing your morning coffee, picking up everyday
         essentials, or selecting from our beer, wine, and liquor collection,
